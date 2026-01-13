@@ -1,0 +1,161 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7654624113632064237
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7654624113632064147}
+  - component: {fileID: 7654624113632064236}
+  m_Layer: 0
+  m_Name: CheatCodeManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7654624113632064147
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7654624113632064237}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7654624113632064236
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7654624113632064237}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -2031184907, guid: 7f5915b7b2223784297678c3d3db64f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  continueMove_Controller: {fileID: 0}
+  teleportMove_Controller: {fileID: 0}
+  continueMove_HandGesture: {fileID: 0}
+  teleportMove_HandGesture: {fileID: 0}
+  PerformancePanel: {fileID: 0}
+  cheatCodeInputActions:
+  - inputActionProperty:
+      m_UseReference: 1
+      m_Action:
+        m_Name: Input Action Property
+        m_Type: 0
+        m_ExpectedControlType: 
+        m_Id: dab617ef-828d-4265-a18c-3e139756e834
+        m_Processors: 
+        m_Interactions: 
+        m_SingletonActionBindings: []
+        m_Flags: 0
+      m_Reference: {fileID: -5061525298183006107, guid: eda23338580e5fb4f8c355a97564d9d8,
+        type: 3}
+    code: A
+  - inputActionProperty:
+      m_UseReference: 1
+      m_Action:
+        m_Name: Input Action Property
+        m_Type: 0
+        m_ExpectedControlType: 
+        m_Id: dab617ef-828d-4265-a18c-3e139756e834
+        m_Processors: 
+        m_Interactions: 
+        m_SingletonActionBindings: []
+        m_Flags: 0
+      m_Reference: {fileID: -3689321269833106385, guid: eda23338580e5fb4f8c355a97564d9d8,
+        type: 3}
+    code: B
+  - inputActionProperty:
+      m_UseReference: 1
+      m_Action:
+        m_Name: Input Action Property
+        m_Type: 0
+        m_ExpectedControlType: 
+        m_Id: dab617ef-828d-4265-a18c-3e139756e834
+        m_Processors: 
+        m_Interactions: 
+        m_SingletonActionBindings: []
+        m_Flags: 0
+      m_Reference: {fileID: -1300765631265596836, guid: eda23338580e5fb4f8c355a97564d9d8,
+        type: 3}
+    code: X
+  - inputActionProperty:
+      m_UseReference: 1
+      m_Action:
+        m_Name: Input Action Property
+        m_Type: 0
+        m_ExpectedControlType: 
+        m_Id: dab617ef-828d-4265-a18c-3e139756e834
+        m_Processors: 
+        m_Interactions: 
+        m_SingletonActionBindings: []
+        m_Flags: 0
+      m_Reference: {fileID: -2165388615521005379, guid: eda23338580e5fb4f8c355a97564d9d8,
+        type: 3}
+    code: Y
+  cheatCodes:
+  - code: AABB
+    SwitchButton: 1
+    TrueAction:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 0}
+          m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_MethodName: SetActive
+          m_Mode: 6
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 1
+          m_CallState: 2
+    FalseAction:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 0}
+          m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_MethodName: SetActive
+          m_Mode: 6
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - code: XYXY
+    SwitchButton: 0
+    TrueAction:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 0}
+          m_TargetAssemblyTypeName: HeightMatching, Assembly-CSharp
+          m_MethodName: HeightMatchingFunc
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    FalseAction:
+      m_PersistentCalls:
+        m_Calls: []

@@ -1,0 +1,31 @@
+{
+    "name": "Yomov.Core.Package.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:e34a5702dd353724aa315fb8011f08c3",
+        "GUID:4d1926c9df5b052469a1c63448b7609a",
+        "GUID:4847341ff46394e83bb78fbd0652937e"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.tuyoogame.yooasset",
+            "expression": "2.3.16",
+            "define": "YOOASSET_2_3_16"
+        },
+        {
+            "name": "com.unity.xr.openxr",
+            "expression": "1.14.0",
+            "define": "YOMOV_OPENXR"
+        }
+    ],
+    "noEngineReferences": false
+}

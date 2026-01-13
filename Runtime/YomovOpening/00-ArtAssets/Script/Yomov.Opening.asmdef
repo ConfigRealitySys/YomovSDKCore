@@ -1,0 +1,20 @@
+{
+    "name": "Yomov.Opening",
+    "rootNamespace": "",
+    "references": [
+        "GUID:aeb2e1191eff7224e8a55d44af9f707e",
+        "GUID:9c23ded0a0ad95e438d48c29021297af",
+        "GUID:d8b63aba1907145bea998dd612889d6b",
+        "GUID:e409b6dbcff1120428df2467bd23082e",
+        "GUID:749d921add27a3240b2d5e09eee5b20f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

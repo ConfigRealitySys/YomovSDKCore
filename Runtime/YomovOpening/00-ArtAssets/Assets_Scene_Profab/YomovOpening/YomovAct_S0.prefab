@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1246403106741665070
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7446074480658469847}
+  - component: {fileID: 8640791610380074798}
+  m_Layer: 0
+  m_Name: YomovPlot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7446074480658469847
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1246403106741665070}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5149402086307733682}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8640791610380074798
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1246403106741665070}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1217545432, guid: 7f5915b7b2223784297678c3d3db64f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  plotName: "\u6559\u5B66\u533A\u57DF"
+  id: e62f0d6b-1951-4035-a119-7bcbcf165c5b
+  plotType: 0
+  relatedVehicle: {fileID: 0}
+  triggerType: 0
+  OnSwitchPlot:
+    m_PersistentCalls:
+      m_Calls: []
+  index: 0
+  plotBoundary:
+  - {x: 1, y: 0, z: -2}
+  - {x: 1, y: 0, z: 2}
+  - {x: -1, y: 0, z: 2}
+  - {x: -1, y: 0, z: -2}
+  guidePoint: {x: 0, y: 0, z: 0}
+  bestViewArea: 0
+  bestViewAreaPoints:
+  - {x: -0.5, y: 0, z: -0.5}
+  - {x: -0.5, y: 0, z: 0.5}
+  - {x: 0.5, y: 0, z: 0.5}
+  - {x: 0.5, y: 0, z: -0.5}
+  displayDelay: 30
+--- !u!1 &3369383893143449958
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5149402086307733682}
+  - component: {fileID: 999331184422990198}
+  m_Layer: 0
+  m_Name: YomovAct_S0
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5149402086307733682
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3369383893143449958}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.16, z: 7.524}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7446074480658469847}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &999331184422990198
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3369383893143449958}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -562268731, guid: 7f5915b7b2223784297678c3d3db64f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  id: e1eadd72-4fa8-434f-a92f-8a28f163d7a7
+  actName: Intro_S0_Tutorial Act1
+  tutoringAct: 1
+  OnSwitchAct:
+    m_PersistentCalls:
+      m_Calls: []
+  actAreaPoints:
+  - {x: 1, y: 0, z: -2}
+  - {x: 1, y: 0, z: 2}
+  - {x: -1, y: 0, z: 2}
+  - {x: -1, y: 0, z: -2}
+  arrivalAreaPoints:
+  - {x: 0.8, y: 0, z: -1.8}
+  - {x: 0.8, y: 0, z: -0.3}
+  - {x: -0.8, y: 0, z: -0.3}
+  - {x: -0.8, y: 0, z: -1.8}
+  mainAreaPoints:
+  - {x: 0.99, y: 0, z: -1.99}
+  - {x: 0.99, y: 0, z: 1.99}
+  - {x: -0.99, y: 0, z: 1.99}
+  - {x: -0.99, y: 0, z: -1.99}
+  EntrancePosition: {x: -1.47291, y: 0, z: -0.986732}
+  EntranceRotation: {x: 0.61982733, y: 90.794266, z: 359.8135}
+  exitPoint: {x: 0, y: 0, z: 1}
+  isExitPointSet: 1
+  isCenterPointUpdated: 1
+  transitionEffect: 0
+  closeEyeDuration: 2
+  duration: 180

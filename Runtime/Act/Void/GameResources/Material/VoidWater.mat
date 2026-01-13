@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: VoidWater
+  m_Shader: {fileID: 4800000, guid: 65528ee1114832048bc3ea6f8601034c, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Logo:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 5, y: 7}
+        m_Offset: {x: -0.07, y: 1.03}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ReflectionTex:
+        m_Texture: {fileID: 8900000, guid: 8151985b98430a547b477a217847d602, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _WavesNormal:
+        m_Texture: {fileID: 2800000, guid: 1a62f25674900aa4ca4b974b521a9813, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Alpha: 1
+    - _AlphaCutoff: 0.5
+    - _EdgeRange: 1
+    - _EnvironmentReflections: 1
+    - _Float0: 163.42
+    - _Float1: 0.17
+    - _Float2: 0.044
+    - _Float3: 0.05
+    - _Float4: 40
+    - _FresnelPower: 40
+    - _FresnelScale: 0.02
+    - _LogoHight: 0.17
+    - _Metallic: 0
+    - _NormalScale_Logo: 0.044
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _Smoothness: 1
+    - _SpecularHighlights: 1
+    - _Speed: 1
+    - _TileFresnel: -1
+    - _WavesNormalIntensity: 0.5
+    - _WavesSpeed: 0.154
+    - _WavesTile: 0.1
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 0}
+    - _EmissionColor: {r: 1, g: 1, b: 1, a: 1}
+    - _FresnelColor: {r: 0.3132075, g: 0.3132075, b: 0.3132075, a: 0}
+    - _LightColor: {r: 42.722507, g: 42.722507, b: 42.722507, a: 1}
+    - _ReflectionColor: {r: 0.3660378, g: 0.3660378, b: 0.3660378, a: 0}
+    - _Vector1: {r: 1, g: 1, b: 1, a: 0}
+  m_BuildTextureStacks: []
