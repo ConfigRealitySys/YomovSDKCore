@@ -33,7 +33,7 @@ namespace Yomov
         
         private void OnDestroy()
         {
-            if(!CoreConfigManager.Instance.isOpen)
+            if(!CoreConfigManager.Instance.isOpen && YomovClientManager.Instance != null)
             {
                 YomovClientManager.Instance.OnStartGame -= StartGame;
             }

@@ -1,0 +1,3 @@
+YOMOV is China's leading LBEVR distribution platform, connecting premium LBEVR content with users through offline retail locations. The YOMOV SDK enables developers to rapidly integrate with the platform, interface with YOMOV's operational systems, and complete the VR application distribution ecosystem.
+
+YOMOV SDK Core is the essential functionality for integrating with the YOMOV distribution platform,  featuring:  authentication, broadcast control system communication, multi-application bridge synchronization, large-scale spatial path support, and multi-device adaptation.

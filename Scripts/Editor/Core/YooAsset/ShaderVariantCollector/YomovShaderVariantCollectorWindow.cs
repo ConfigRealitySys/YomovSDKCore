@@ -12,7 +12,9 @@ using YooAsset.Editor;
 
 public class YomovShaderVariantCollectorWindow : EditorWindow
 {
-    [MenuItem("YOMOVLBE SDK/AB包/着色器变种收集器", false, 100)]
+    #if YOOASSET_2_3_16
+    [MenuItem("YOMOV SDK/AssetBundle/着色器变种收集器", false, 100)]
+    #endif
     public static void OpenWindow()
     {
         YomovShaderVariantCollectorWindow window = GetWindow<YomovShaderVariantCollectorWindow>("着色器变种收集工具", true);

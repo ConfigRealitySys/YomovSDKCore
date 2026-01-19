@@ -112,15 +112,9 @@ namespace Yomov
             {
                 Debug.Log(
                     $"片头创建模型 同队远程玩家 contentId:{contentId}  teamId：{teamId} LocalTeamId：{CommandLineArgs.teamOriginID} playerIndex {playerOriginId} avatarResourceName {avatarSkinResourceName}");
-                var avatarConfig = YomovConfig.Instance.ConfigData.avatarConfigs.Find(config => config.name == avatarSkinResourceName);
-                if(avatarConfig == null){
-                    Debug.Log($"avatarConfig为空，查询avatarConfigs中的第一个");
-                    // 查询avatarConfigs中的第一个
-                    avatarConfig = YomovConfig.Instance.ConfigData.avatarConfigs.FirstOrDefault();
-                }
                 if(playerOriginId != CommandLineArgs.playerOriginID){
                     // 如果是同队，且avatarConfig不为空，则使用avatarConfig.model
-                    model = Instantiate(avatarConfig.model);
+                    model = Instantiate(YomovConfig.Instance.MultiAvatarTeamPrefab);
                     Debug.Log("生成同队片头玩家模型");
                 }
             }else{

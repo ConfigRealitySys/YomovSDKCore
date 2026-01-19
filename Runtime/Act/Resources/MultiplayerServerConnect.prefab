@@ -1,0 +1,221 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &226507391273825268
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9173721827535413296}
+  m_Layer: 0
+  m_Name: MultiplayerServerConnect
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9173721827535413296
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 226507391273825268}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2956851370937311742}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &9158208920777485969
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2956851370937311742}
+  - component: {fileID: 5283151200580300659}
+  - component: {fileID: 8446736139567017508}
+  m_Layer: 0
+  m_Name: TrackingSync
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2956851370937311742
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9158208920777485969}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 9173721827535413296}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5283151200580300659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9158208920777485969}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -267824818, guid: 7f5915b7b2223784297678c3d3db64f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  defaultHeight: 1.7
+  syncPointState: 0
+  avatarSyncPointData:
+    RootPoint:
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 0}
+    HeadPoint:
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 0}
+    RightHandPoint:
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 0}
+    LeftHandPoint:
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 0}
+    syncPointState: 0
+    BodyScale: 1
+    LeftHandISTracking: 0
+    RightHandISTracking: 0
+  head: {fileID: 0}
+  leftHand: {fileID: 0}
+  rightHand: {fileID: 0}
+--- !u!114 &8446736139567017508
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9158208920777485969}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -2132472288, guid: 7f5915b7b2223784297678c3d3db64f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  LeftHandRoot: {fileID: 0}
+  RightHandRoot: {fileID: 0}
+  handTrackingDataSources:
+    LeftHand:
+      Thumb:
+        Metacarpal: {fileID: 0}
+        Proximal: {fileID: 0}
+        Intermediate: {fileID: 0}
+        Distal: {fileID: 0}
+      Index:
+        Metacarpal: {fileID: 0}
+        Proximal: {fileID: 0}
+        Intermediate: {fileID: 0}
+        Distal: {fileID: 0}
+      Middle:
+        Metacarpal: {fileID: 0}
+        Proximal: {fileID: 0}
+        Intermediate: {fileID: 0}
+        Distal: {fileID: 0}
+      Ring:
+        Metacarpal: {fileID: 0}
+        Proximal: {fileID: 0}
+        Intermediate: {fileID: 0}
+        Distal: {fileID: 0}
+      Little:
+        Metacarpal: {fileID: 0}
+        Proximal: {fileID: 0}
+        Intermediate: {fileID: 0}
+        Distal: {fileID: 0}
+    RightHand:
+      Thumb:
+        Metacarpal: {fileID: 0}
+        Proximal: {fileID: 0}
+        Intermediate: {fileID: 0}
+        Distal: {fileID: 0}
+      Index:
+        Metacarpal: {fileID: 0}
+        Proximal: {fileID: 0}
+        Intermediate: {fileID: 0}
+        Distal: {fileID: 0}
+      Middle:
+        Metacarpal: {fileID: 0}
+        Proximal: {fileID: 0}
+        Intermediate: {fileID: 0}
+        Distal: {fileID: 0}
+      Ring:
+        Metacarpal: {fileID: 0}
+        Proximal: {fileID: 0}
+        Intermediate: {fileID: 0}
+        Distal: {fileID: 0}
+      Little:
+        Metacarpal: {fileID: 0}
+        Proximal: {fileID: 0}
+        Intermediate: {fileID: 0}
+        Distal: {fileID: 0}
+  handTrackingData:
+    LeftHand:
+      Thumb:
+        Metacarpal: {x: 0, y: 0, z: 0, w: 0}
+        Proximal: {x: 0, y: 0, z: 0, w: 0}
+        Intermediate: {x: 0, y: 0, z: 0, w: 0}
+        Distal: {x: 0, y: 0, z: 0, w: 0}
+      Index:
+        Metacarpal: {x: 0, y: 0, z: 0, w: 0}
+        Proximal: {x: 0, y: 0, z: 0, w: 0}
+        Intermediate: {x: 0, y: 0, z: 0, w: 0}
+        Distal: {x: 0, y: 0, z: 0, w: 0}
+      Middle:
+        Metacarpal: {x: 0, y: 0, z: 0, w: 0}
+        Proximal: {x: 0, y: 0, z: 0, w: 0}
+        Intermediate: {x: 0, y: 0, z: 0, w: 0}
+        Distal: {x: 0, y: 0, z: 0, w: 0}
+      Ring:
+        Metacarpal: {x: 0, y: 0, z: 0, w: 0}
+        Proximal: {x: 0, y: 0, z: 0, w: 0}
+        Intermediate: {x: 0, y: 0, z: 0, w: 0}
+        Distal: {x: 0, y: 0, z: 0, w: 0}
+      Little:
+        Metacarpal: {x: 0, y: 0, z: 0, w: 0}
+        Proximal: {x: 0, y: 0, z: 0, w: 0}
+        Intermediate: {x: 0, y: 0, z: 0, w: 0}
+        Distal: {x: 0, y: 0, z: 0, w: 0}
+    RightHand:
+      Thumb:
+        Metacarpal: {x: 0, y: 0, z: 0, w: 0}
+        Proximal: {x: 0, y: 0, z: 0, w: 0}
+        Intermediate: {x: 0, y: 0, z: 0, w: 0}
+        Distal: {x: 0, y: 0, z: 0, w: 0}
+      Index:
+        Metacarpal: {x: 0, y: 0, z: 0, w: 0}
+        Proximal: {x: 0, y: 0, z: 0, w: 0}
+        Intermediate: {x: 0, y: 0, z: 0, w: 0}
+        Distal: {x: 0, y: 0, z: 0, w: 0}
+      Middle:
+        Metacarpal: {x: 0, y: 0, z: 0, w: 0}
+        Proximal: {x: 0, y: 0, z: 0, w: 0}
+        Intermediate: {x: 0, y: 0, z: 0, w: 0}
+        Distal: {x: 0, y: 0, z: 0, w: 0}
+      Ring:
+        Metacarpal: {x: 0, y: 0, z: 0, w: 0}
+        Proximal: {x: 0, y: 0, z: 0, w: 0}
+        Intermediate: {x: 0, y: 0, z: 0, w: 0}
+        Distal: {x: 0, y: 0, z: 0, w: 0}
+      Little:
+        Metacarpal: {x: 0, y: 0, z: 0, w: 0}
+        Proximal: {x: 0, y: 0, z: 0, w: 0}
+        Intermediate: {x: 0, y: 0, z: 0, w: 0}
+        Distal: {x: 0, y: 0, z: 0, w: 0}

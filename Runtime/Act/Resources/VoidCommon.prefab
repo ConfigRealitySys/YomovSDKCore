@@ -11,10 +11,11 @@ GameObject:
   - component: {fileID: 4841431844254307409}
   - component: {fileID: 6515599339213183824}
   - component: {fileID: 3613128277249198927}
-  - component: {fileID: 4103644950415292155}
   - component: {fileID: 1378804848944198651}
   - component: {fileID: 8484385750542469103}
   - component: {fileID: 4504636801212264926}
+  - component: {fileID: 1741176878896359590}
+  - component: {fileID: 1910678070820063121}
   m_Layer: 8
   m_Name: VoidCommon
   m_TagString: Untagged
@@ -66,18 +67,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   vrRig: {fileID: 3892868358061084740}
   xrOrigin: {fileID: 7424500738535137643}
---- !u!114 &4103644950415292155
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1281659564806648725}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: -678695259, guid: 7f5915b7b2223784297678c3d3db64f8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &1378804848944198651
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -102,7 +91,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1281659564806648725}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: -1278972133, guid: 7f5915b7b2223784297678c3d3db64f8, type: 3}
+  m_Script: {fileID: -1328431829, guid: 7f5915b7b2223784297678c3d3db64f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   sceneNames: []
@@ -116,6 +105,33 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e8179475f8007304d815a733d1e8319f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1741176878896359590
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1281659564806648725}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1344406223, guid: 7f5915b7b2223784297678c3d3db64f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  getRoute: 0
+  CurrentPlot: {fileID: 0}
+  TeamNumber: 0
+--- !u!114 &1910678070820063121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1281659564806648725}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1029034598, guid: 7f5915b7b2223784297678c3d3db64f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1001 &650446077158620002
@@ -134,7 +150,7 @@ PrefabInstance:
     - target: {fileID: 3185734411572320401, guid: d81a6fb989ef06c45b09db89284bbc35,
         type: 3}
       propertyPath: m_Name
-      value: TestComponent
+      value: LBETestTool
       objectReference: {fileID: 0}
     - target: {fileID: 3185734411572320401, guid: d81a6fb989ef06c45b09db89284bbc35,
         type: 3}
@@ -617,7 +633,7 @@ PrefabInstance:
     - target: {fileID: 226507391273825268, guid: 041084e8c8b9576499ac76c70c5aa568,
         type: 3}
       propertyPath: m_Name
-      value: CoreComponents
+      value: MultiplayerServerConnect
       objectReference: {fileID: 0}
     - target: {fileID: 5283151200580300659, guid: 041084e8c8b9576499ac76c70c5aa568,
         type: 3}

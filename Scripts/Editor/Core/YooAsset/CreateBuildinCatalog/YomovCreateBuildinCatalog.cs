@@ -12,8 +12,10 @@ namespace YooAsset
     public class YomovCreateBuildinCatalogWindow : EditorWindow
     {
         static YomovCreateBuildinCatalogWindow _thisInstance;
-
-        [MenuItem("YOMOVLBE SDK/AB包/生成工具（Catalog）", false, 101)]
+        
+        #if YOOASSET_2_3_16
+        [MenuItem("YOMOV SDK/AssetBundle/生成工具（Catalog）", false, 101)]
+        #endif
         static void ShowWindow()
         {
             if (_thisInstance == null)

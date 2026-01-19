@@ -266,6 +266,11 @@ namespace Yomov
             yield return new WaitForEndOfFrame();
             xrOrigin.RequestedTrackingOriginMode = XROrigin.TrackingOriginMode.Floor;
         }
+
+        public void SetXROrginBind(Transform _XROrginTransform)
+        {
+            xrOrigin = _XROrginTransform.GetComponent<XROrigin>();
+        }
 #else
         // XR 包未安装时的简化实现
         public void Awake()
@@ -334,6 +339,11 @@ namespace Yomov
             }
             
             yield return null;
+        }
+
+        public void SetXROrginBind(Transform _XROrginTransform)
+        {
+            
         }
 #endif
 

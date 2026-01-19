@@ -30,13 +30,6 @@ namespace Yomov
         // Start is called before the first frame update
         async void Start()
         {
-            if(CommandLineArgs.JsonData == null){
-                Debug.LogError("Json数据为空");
-                if(YomovConfig.Instance.ConfigData.buildType == BuildType.Test){
-                    CoreConfigManager.Instance.SetCommandLineArgsData();
-                }
-            }
-
             isFixedPath = CommandLineArgs.JsonData.pathType == "fixed";
 
             if(isFixedPath)
@@ -78,10 +71,13 @@ namespace Yomov
 
         private void SwitchScene()
         {
+            Debug.Log("准备加载片头场景");
             // 根据长片头/短片头加载不同的场景
             // 在当前场景，加载Unity场景，并行两个场景
             string openingType = CommandLineArgs.JsonData.openingType;
             if(openingType == "Full"){
+
+                AddTutoringSceneActInfo();
                  // Debug.Log("进入第一个场景");
                 //进入第一个场景
                 _ = YomovActManager.Instance.LoadNextPlot(false);
@@ -115,6 +111,31 @@ namespace Yomov
             // var _OpenPlotTriggerComponent = _plotTrigger.GetComponent<OpenPlotTrigger>();
             // _OpenPlotTriggerComponent.ShowStartPlotTip(initBoundOnStart.transform.TransformPoint(initBoundOnStart.center));
 
+        }
+
+        void AddTutoringSceneActInfo()
+        {
+            ActInfo actInfo = new ActInfo(
+                false, 
+                new Vector3(0, 0, 0), 
+                new Vector3(0, 0, 1), 
+                new Vector3(0, 0, 0), // Position
+                new Vector3(0, YomovActConfig.Instance.StartForwardYaw, 0), // EulerAngle
+                new List<Vector3>(), 
+                new List<Vector3>(), 
+                new List<Vector3>(), 
+                new Vector3(0.9712522f, 0, -2.01922965f), // EntrancePosition
+                new Vector3(0, 0, 0), // EntranceRotation
+                180f, 
+                10f, 
+                "Intro_S0_Tutorial Act1", 
+                ""
+            );
+            
+            
+            actInfo.Position = YomovActConfig.Instance.EntrancePoint - Quaternion.Euler(actInfo.EulerAngle) * actInfo.EntrancePosition.Value;
+            YomovActConfig.Instance.ActInfos ??= new List<ActInfo>();
+            YomovActConfig.Instance.ActInfos.Insert(0, actInfo);
         }
 
         public void ApplicationQuit()

@@ -4,7 +4,9 @@
     "references": [
         "GUID:e34a5702dd353724aa315fb8011f08c3",
         "GUID:4d1926c9df5b052469a1c63448b7609a",
-        "GUID:4847341ff46394e83bb78fbd0652937e"
+        "GUID:4847341ff46394e83bb78fbd0652937e",
+        "GUID:f9fe0089ec81f4079af78eb2287a6163",
+        "GUID:e40ba710768534012815d3193fa296cb"
     ],
     "includePlatforms": [
         "Editor"
@@ -25,6 +27,11 @@
             "name": "com.unity.xr.openxr",
             "expression": "1.14.0",
             "define": "YOMOV_OPENXR"
+        },
+        {
+            "name": "com.unity.xr.management",
+            "expression": "4.0.0",
+            "define": "UNITY_XR_MANAGEMENT"
         }
     ],
     "noEngineReferences": false

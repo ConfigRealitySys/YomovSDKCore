@@ -8,8 +8,8 @@ public class SingleAvatarMirrorSpawn : MonoBehaviour
     //生成SingleAvatar
     private void Start()
     {
-        FindObjectOfType<MirrorObjManager>().OnSwitchAvatar += SpawnAvatar;
-        SpawnAvatar(true);
+        // FindObjectOfType<MirrorObjManager>().OnSwitchAvatar += SpawnAvatar;
+        // SpawnAvatar(true);
     }
 
     private void SpawnAvatar()

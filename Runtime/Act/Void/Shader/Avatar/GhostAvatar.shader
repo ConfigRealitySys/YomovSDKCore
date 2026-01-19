@@ -136,6 +136,7 @@ Shader "Aiferu/URP/Avatar/GhostAvatar"
 				
 				
 				half4 col = (starColor * _StarColor) + (fresnel *_BackgroundColor)+ (mask * _LineColor);
+				col = saturate(col);
 				return col*_Alpha;
 			}
 			ENDCG

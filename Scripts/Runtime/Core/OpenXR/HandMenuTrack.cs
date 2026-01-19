@@ -143,8 +143,8 @@ public class HandMenuTrack : MonoBehaviour
     {
         Transform cameraTransform;
         TryGetCamera(out cameraTransform);
-        var leftMeetsRequirements = PalmMeetsRequirements(cameraTransform, HandTrackedAnchor, m_MenuHandedness == MenuHandedness.Right);
-        var rightMeetsRequirements = PalmMeetsRequirements(cameraTransform, HandTrackedAnchor, m_MenuHandedness == MenuHandedness.Right);
+        var leftMeetsRequirements = HandTrackedAnchor != null ? PalmMeetsRequirements(cameraTransform, HandTrackedAnchor, m_MenuHandedness == MenuHandedness.Right) : false;
+        var rightMeetsRequirements = HandTrackedAnchor != null ? PalmMeetsRequirements(cameraTransform, HandTrackedAnchor, m_MenuHandedness == MenuHandedness.Right) : false;
 
         if (m_MenuHandedness == MenuHandedness.Left)
         {

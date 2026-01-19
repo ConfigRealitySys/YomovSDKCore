@@ -269,8 +269,11 @@ namespace Yomov
 
         private void OnDestroy()
         {
-            _openingBoundary.ExitBoundary -= ExitBoundary;
-            _openingBoundary.EnterBoundary -= EnterBoundary;
+            if(_openingBoundary != null)
+            {
+                _openingBoundary.ExitBoundary -= ExitBoundary;
+                _openingBoundary.EnterBoundary -= EnterBoundary;
+            }
         }
 
 
